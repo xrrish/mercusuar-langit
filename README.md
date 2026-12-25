@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Penjaga Mercusuar Langit
 
 ![Concept render: the lighthouse shines over the island at night](docs/cover.jpg)
